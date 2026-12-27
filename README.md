@@ -1,81 +1,55 @@
-<h2 align="left">👋 Hi, I’m Om Saini <br>🎯 Passionate FullStack Developer |🚀 Tech Enthusiast | <br>🎮 When I'm not coding, you'll find me conquering virtual worlds.<br>😉 Always up for a gaming sesh✨</h2>
+<div align="center">
 
-###
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1100&color=7AA2F7&center=true&vCenter=true&width=680&lines=hey%2C+i'm+om+%E2%80%94+i+build+stuff+that+actually+ships;web+apps+%C2%B7+real-time+backends+%C2%B7+native+tools;currently+entering+my+gen-ai+%26+agents+era;afk+%3D+conquering+virtual+worlds+%F0%9F%8E%AE)](https://git.io/typing-svg)
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=express" height="30" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="30" alt="sass logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=materialui" height="30" alt="materialui logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eslint/eslint-original.svg" height="30" alt="eslint logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://foliome-mu.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/om-saini/)
+[![Gmail](https://img.shields.io/badge/omsaini.tech%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:omsaini.tech@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=omsaini-1441&color=7aa2f7&style=flat-square&label=VISITORS)](https://github.com/omsaini-1441)
+
 </div>
 
-###
+---
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/om-saini/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="mailto:omsaini.tech@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="maxxxam#5507" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-  <a href="https://www.instagram.com/nommm._._/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-</div>
+```ts
+const om = {
+  builds: [
+    "full-stack web apps (with way too much attention to motion)",
+    "real-time backends, queues & event-driven pipelines",
+    "mobile apps, native windows tools & browser extensions",
+  ],
+  currentlyCooking: "gen-ai era — llm workflows, tool-calling agents & ai-native apps",
+  petPeeves: ["bloated software", "janky animations", "tabs > spaces (just kidding)"],
+  afk: "always down for a co-op / gaming sesh",
+};
+```
 
-###
+---
 
-<img align="right" height="150" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHo3OHJsMGsyZWpxcW00c2JnaGI3eHh0aW8zNWxhdGFzZGdpaGdqNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5quxvnjc77jutz5KGR/giphy.gif"  />
-
-###
+### 🛠️ What's in my toolbox
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=omsaini-1441&hide_title=false&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=omsaini-1441&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=omsaini-1441&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-  <img src="https://github-profile-trophy.vercel.app?username=omsaini-1441&theme=dracula" height="150" alt="trophy graph"  />
+
+[![Tech Stack](https://skillicons.dev/icons?i=ts,nextjs,react,vite,tailwind,nodejs,nestjs,prisma,postgres,mongodb,supabase,redis,rabbitmq,docker,kotlin,cs,dotnet,vercel,git,github&perline=10)](https://skillicons.dev)
+
+<sub><b>Currently unlocking:</b> Gemini & LLM SDKs · Tool-Calling Agents · RAG · Python</sub>
+
 </div>
 
-###
+---
 
-<br clear="both">
+### ⚡ Streak & Contribution Snake
 
-<img src="https://raw.githubusercontent.com/omsaini-1441/omsaini-1441/output/snake.svg" alt="Snake animation" />
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=omsaini-1441&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak stats" />
+</div>
 
-###
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omsaini-1441/omsaini-1441/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/omsaini-1441/omsaini-1441/output/github-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/omsaini-1441/omsaini-1441/output/github-snake.svg" />
+  </picture>
+</div>
